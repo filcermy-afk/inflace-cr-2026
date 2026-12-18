@@ -1,2 +1,7 @@
-# inflace-cr-2026
-Grafy v R ke komentáři o české inflaci (prosinec 2026)
+# Inflace v ČR 2026: grafy ke komentáři
+
+Kód v R (ggplot2), kterým jsem vytvořil grafy ke komentáři „Ropa zlevňuje, domácí inflace ne“ (prosinec 2026).
+
+Soubor grafy_inflace.R obsahuje data i kód pro oba grafy. Data pocházejí z ČSÚ (inflace a její rozklad podle oddílů) a ČNB (repo sazba). U každé hodnoty v kódu je uveden její zdroj. Uzávěrka dat: 17. 12. 2026.
+
+Autor: Filip Čermák
